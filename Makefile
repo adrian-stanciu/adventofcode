@@ -1,7 +1,7 @@
 .PHONY: build run clean
 
 FIRST := 2015
-LAST := 2025
+LAST := 2026
 
 build:
 	for i in $$(seq ${FIRST} ${LAST}); do \
