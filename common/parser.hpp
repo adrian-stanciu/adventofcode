@@ -28,6 +28,9 @@ namespace {
 
     [[maybe_unused]] inline auto str2num(std::string_view sv)
     {
+        if (sv[0] == '+')
+            sv.remove_prefix(1);
+
         auto n = 0l;
         std::from_chars(sv.data(), sv.data() + sv.size(), n);
         return n;
