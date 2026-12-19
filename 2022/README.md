@@ -1,9 +1,9 @@
 ### C++ solutions for [Advent of Code 2022](https://adventofcode.com/2022)
 
 #### Prerequisites
-* 64-bit Linux
-* g++ with c++23 support
-* make
+* x86-64 Linux (tested on Ubuntu 26.04.1 LTS)
+* GCC with C++23 support (tested with 15.2.0)
+* GNU Make (tested with 4.4.1)
 
 #### Compile
     make build
