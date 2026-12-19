@@ -36,7 +36,7 @@ namespace {
         }
 
         std::array<unsigned char, MD5SumLen> md5sum;
-        mbedtls_md5_ret(reinterpret_cast<const unsigned char*>(s.data()), s.size(), md5sum.data());
+        mbedtls_md5(reinterpret_cast<const unsigned char*>(s.data()), s.size(), md5sum.data());
 
         std::string hash;
         hash.reserve(2 * MD5SumLen);
